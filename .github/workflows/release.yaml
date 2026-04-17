@@ -88,7 +88,7 @@ jobs:
         sha256sum heike_*.tar.gz > checksums.txt
 
     - name: Publish GitHub release
-      uses: softprops/action-gh-release@v2
+      uses: softprops/action-gh-release@v3
       with:
         files: |
           dist/heike_*.tar.gz
